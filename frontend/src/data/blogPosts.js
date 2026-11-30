@@ -1,5 +1,59 @@
 export const blogPosts = [
   {
+    slug: 'tsmc-chip-plant-brazos-county-2026-december-10-hearing-bryan-college-station-housing',
+    title: `TSMC's Proposed $22.6 Billion Chip Plant in Brazos County: The December 10 Hearing and What It Could Mean for Bryan-College Station Housing`,
+    category: 'Market Update',
+    date: 'November 2026',
+    readTime: '6 min read',
+    excerpt: `TSMC has filed for a state-backed school tax break on a proposed $22.6 billion chip plant in southern Brazos County, and College Station ISD holds a public hearing on December 10. Here is what has been filed, the dates ahead, and what homeowners, buyers, and investors in Bryan-College Station should watch.`,
+    metaDescription: `TSMC chip plant in Brazos County: what the $22.6B proposal, the Dec. 10 College Station ISD hearing, and the Dec. 24 deadline mean for local housing.`,
+    image: '/assets/images/blog-covers/tsmc-chip-plant-brazos-county-2026-december-10-hearing-bryan-college-station-housing.jpg',
+    content: [
+      { type: 'p', text: `The proposed TSMC chip plant in Brazos County is the newest big economic story in the Brazos Valley. Taiwan Semiconductor Manufacturing Co. has applied for a Texas school property tax break on a proposed $22.6 billion semiconductor plant on just over 3,200 acres in southern Brazos County, and College Station ISD will hold a public hearing on the request on Thursday, December 10, 2026, at 5 p.m. in the CSISD Boardroom at 1812 Welsh Avenue in College Station.` },
+      { type: 'p', text: `It is important to say up front that nothing is final. According to KBTX, TSMC has not made a final decision on where to build, the land is under contract but has not been purchased, and the company's filing says its agreements are not yet binding. Brazos County officials have confirmed that Arizona remains an alternative. Here is what has actually been filed, the dates coming up in December, and how a project like this could touch the Bryan-College Station housing market if it moves forward.` },
+      { type: 'h2', text: `What TSMC Has Proposed for Brazos County` },
+      { type: 'p', text: `Based on reporting from KBTX and The Eagle, these are the key facts in the application:` },
+      { type: 'ul', items: [
+        `Investment: about $22.6 billion for a fabrication plant that would make leading-edge logic chips using 2-nanometer or better technology.`,
+        `Site: just over 3,200 acres (College Station ISD lists the proposed reinvestment zone at about 3,232 acres) in Precinct 1, north of Koppe Bridge Road and west of I&GN Road in southern Brazos County.`,
+        `Jobs: TSMC's filing says the plant would employ up to 2,099 people at an average salary of about $133,000.`,
+        `Utilities: Bryan Texas Utilities provides power to the area and Wellborn Special Utility District provides water service. County officials have said the developer plans to buy water from a third party and do not expect an impact on local water resources.`,
+        `Construction: activity is projected to peak at thousands of jobs in 2029, according to The Eagle's reporting summarized by Wisevoter.`
+      ] },
+      { type: 'h2', text: `The December 2026 Dates to Know: CSISD Hearing, Board Vote, and the Governor's Deadline` },
+      { type: 'p', text: `TSMC applied under the state's Jobs, Energy, Technology, and Innovation (JETI) program, which gives a company a 10-year break on the school district maintenance-and-operations portion of its property taxes in exchange for major investment and job creation. The portion of school taxes that pays off school debt is not reduced. The Texas Comptroller's office recommended the application and estimated a school property tax break of about $354 million over 20 years, while projecting the project would still generate about $405 million in school operating taxes during that time. KBTX reports that the state would replace the district's lost operating revenue.` },
+      { type: 'ul', items: [
+        `Thursday, December 10, 2026, 5 p.m.: College Station ISD public hearing at the CSISD Boardroom, 1812 Welsh Avenue. Trustees could vote that day.`,
+        `Tuesday, December 15, 2026: CSISD's next regular board meeting, if action is not taken on December 10.`,
+        `Mid-December: Brazos County is expected to schedule its own hearing.`,
+        `Thursday, December 24, 2026: deadline for Gov. Greg Abbott to decide on the agreement, with all parties notified by December 31.`
+      ] },
+      { type: 'p', text: `Both the school board and the governor have to agree for the deal to go forward, and one "no" can end it. CSISD Superintendent Tim Harkrider told KBTX the project could benefit the district in the long run and encouraged residents to share any concerns before a decision is made. If you want to speak or listen in, check the CSISD website for the posted agenda before you go.` },
+      { type: 'h2', text: `What the TSMC Plant Could Mean for Bryan-College Station Housing` },
+      { type: 'p', text: `A project this size would not change home prices overnight, and it may never be built here. But if it moves ahead, these are the housing effects worth watching over the next several years:` },
+      { type: 'ul', items: [
+        `Demand for starter and mid-priced homes. Greater Brazos Partnership CEO Tom Johnson told KBTX the region will need more homes in the $200,000 to $350,000 range. That is projected demand, not a guarantee.`,
+        `Rentals near construction. A construction workforce peaking in the thousands could add short-term rental demand, especially for leases near the south side of College Station and along the Wellborn Road corridor.`,
+        `Traffic on the south side. Johnson acknowledged there will be some short-term traffic impact. Roads like Wellborn Road, Greens Prairie Road, and State Highway 6 toward the south end of the county are the ones to keep an eye on.`,
+        `Land and acreage. Interest in raw land and acreage in southern Brazos County could pick up, and so could questions about how close future homes can be built. Johnson said TSMC wants a buffer of about 1,000 feet from residences.`,
+        `Long-term job base. The Greater Brazos Partnership projects about 7,160 total county jobs at peak in 2033 from the first fab. Those are the partnership's projections, which KBTX has not independently confirmed.`
+      ] },
+      { type: 'h2', text: `What Homeowners, Buyers, and Investors Can Do Now` },
+      { type: 'ul', items: [
+        `Avoid buying or selling on headlines alone. Until TSMC makes a final investment decision, any price effect is speculation.`,
+        `If you own near the proposed site, south of College Station, keep an eye on Brazos County notices about hearings and road plans.`,
+        `Investors weighing rentals should run numbers that work without the plant, and treat any project-driven demand as upside.`
+      ] },
+      { type: 'p', text: `Big announcements tend to bring big questions, and the answers depend on your street, your timeline, and your goals. If you are thinking about buying, selling, or investing in Bryan-College Station and want a calm, local read on how projects like the TSMC proposal fit into today's market, reach out to Rick. He will help you sort facts from forecasts and plan your next move.` },
+    ],
+    sources: [
+      { label: `KBTX: TSMC tax break application heads to governor, school district`, url: `https://www.kbtx.com/2026/11/24/tsmc-tax-break-application-heads-governor-school-district/` },
+      { label: `KBTX: TSMC's plant could reshape Brazos County's economy, utilities`, url: `https://www.kbtx.com/2026/11/25/tsmcs-plant-could-reshape-brazos-countys-economy-utilities/` },
+      { label: `KBTX: College Station ISD discusses potential impact from proposed semiconductor facility`, url: `https://www.kbtx.com/2026/11/25/college-station-isd-discusses-potential-impact-proposed-semiconductor-facility/` },
+      { label: `Wisevoter: College Station ISD to hold TSMC tax hearing Dec. 10`, url: `https://wisevoter.com/world/us/tx/college-station/2026/11/25/college-station-isd-tsmc-tax-hearing-dec-10` },
+    ],
+  },
+  {
     slug: 'holiday-travel-2026-college-station-easterwood-airport-winter-break-guide',
     title: `Holiday Travel 2026 From College Station: Easterwood Airport Parking, Flights, and Texas A&M Winter Break Dates`,
     category: 'Local Guide',
