@@ -4,6 +4,7 @@ import { Button } from '../components/ui/button'
 import { getPostBySlug } from '../data/blogPosts'
 import { getBlogCover } from '../lib/blogCover'
 import Seo from '../components/Seo'
+import BlogLeadPopup from '../components/BlogLeadPopup'
 
 function BlogPost() {
   const { slug } = useParams()
@@ -148,6 +149,8 @@ function BlogPost() {
           </Button>
         </div>
       </section>
+
+      <BlogLeadPopup />
     </article>
   )
 }
