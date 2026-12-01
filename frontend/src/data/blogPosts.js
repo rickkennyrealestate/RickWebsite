@@ -1,5 +1,57 @@
 export const blogPosts = [
   {
+    slug: 'cost-of-living-college-station-bryan-tx-2026-housing-taxes-utilities',
+    title: `Cost of Living in College Station TX (2026): Homes, Taxes & Bills`,
+    category: 'Local Guide',
+    date: 'December 2026',
+    readTime: '6 min read',
+    excerpt: `What it really costs to live in College Station and Bryan in 2026: home prices, the latest property tax rates, sales tax, utilities, and everyday costs, explained for newcomers.`,
+    metaDescription: `Cost of living in College Station TX for 2026: median home price near $319,500 metro-wide, a 1.94% combined tax rate, 8.25% sales tax, and utility tips.`,
+    image: '/assets/images/blog-covers/cost-of-living-college-station-bryan-tx-2026-housing-taxes-utilities.jpg',
+    content: [
+      { type: 'p', text: `If you are weighing a move, the cost of living in College Station, TX is probably near the top of your list. The short version for 2026: Texas has no state income tax, home prices in the College Station-Bryan metro sit a bit below the statewide median, and property taxes are where most of your housing budget planning should go. This guide walks through the big line items with current local numbers and sources.` },
+      { type: 'p', text: `Everything below is a starting point, not a quote. Your own costs depend on the home, the neighborhood, the exemptions you qualify for, and how you live, so treat these figures as a way to frame questions before you buy or rent.` },
+      { type: 'h2', text: `Home Prices in College Station and Bryan in 2026` },
+      { type: 'p', text: `Housing is the biggest piece of the cost of living in College Station. According to Texas REALTORS third-quarter 2026 market data, the median price for the College Station-Bryan metro was about $319,500, up 1.6% from the third quarter of 2025. The same report shows the city of College Station on its own at about $349,900 and Brazos County as a whole at about $325,000.` },
+      { type: 'ul', items: [
+        `Months of inventory: about 4.6 for the metro, compared with 4.4 two years earlier, which gives buyers somewhat more choice than in the tightest years.`,
+        `Days on market: about 64 days for the metro, plus roughly 39 more days from contract to closing.`,
+        `Price cuts: in July 2026, Texas A&M economist Yanling Mayer told KBTX the average seller price cut had reached about 3% of the initial asking price.`
+      ] },
+      { type: 'p', text: `Those are area-wide medians. Prices vary a lot between older Bryan neighborhoods, newer subdivisions on the south side of College Station, and acreage out in the county, and past price trends do not guarantee future ones.` },
+      { type: 'h2', text: `Property Taxes: The Line Item to Plan Around` },
+      { type: 'p', text: `Texas pays for local government largely through property taxes, so your tax bill matters as much as your mortgage rate. For tax year 2026, the City of College Station lists these rates per $100 of taxable value for a home inside the city and College Station ISD:` },
+      { type: 'ul', items: [
+        `City of College Station: $0.530254`,
+        `Brazos County: $0.443474`,
+        `College Station ISD: $0.9702`,
+        `Combined: about $1.94 per $100 of value, before exemptions`
+      ] },
+      { type: 'p', text: `As a rough example, a $350,000 home in College Station would carry about $6,800 a year at the full combined rate. A homestead exemption lowers that: the Texas school district homestead exemption is $140,000, which on its own would trim the school portion by roughly $1,360 a year. In Bryan, the city kept its rate at $0.624 per $100, unchanged since 2022, according to Community Impact; Bryan homes in Bryan ISD also have a different school tax rate, so always check the exact taxing units for any address you are considering.` },
+      { type: 'p', text: `Homes in newer subdivisions may also sit in a MUD or PID with an extra assessment, which can change the math noticeably. Ask for the full list of taxing entities before you make an offer.` },
+      { type: 'h2', text: `Sales Tax, Utilities, and Everyday Costs` },
+      { type: 'ul', items: [
+        `No state income tax: Texas does not tax wages, which offsets part of the property tax bill for many households.`,
+        `Sales tax: purchases in College Station and Bryan generally carry the 8.25% combined rate, the maximum allowed in Texas. Most grocery food is exempt.`,
+        `Electricity: most homes inside College Station get power from College Station Utilities, and most of Bryan is served by Bryan Texas Utilities. Both are city-owned, so you generally do not shop for an electricity plan the way people do in Houston or Dallas.`,
+        `Water, sewer, and trash: these usually come from the city on the same bill in town, or from a water supply corporation or special utility district if you live outside city limits.`,
+        `Summer cooling: long, hot summers mean air conditioning drives the biggest utility bills from roughly June through September, so a home's insulation, windows, and HVAC age are worth a close look.`
+      ] },
+      { type: 'p', text: `For step-by-step setup details, see Rick's guide to setting up utilities in Bryan-College Station.` },
+      { type: 'h2', text: `Renting vs. Buying: What Changes the Math` },
+      { type: 'p', text: `Because Texas A&M brings a large student population, the rental market follows the academic calendar, with heavy lease turnover each summer. Rents close to campus and Northgate can run higher than rents for similar space a few miles out. For buyers who plan to stay several years, a homestead exemption, a fixed mortgage payment, and the chance to build equity can make owning compare well with renting, but closing costs, insurance, and maintenance belong in that comparison too.` },
+      { type: 'h2', text: `Making the Numbers Work for Your Move` },
+      { type: 'p', text: `The best way to understand the cost of living in College Station is to price out real homes: the tax bill for that exact address, the HOA or MUD costs, the insurance quote, and the commute. If you are moving to Bryan-College Station and want a clear picture of what a home in your price range would really cost each month, reach out to Rick. He can pull the tax details, compare neighborhoods side by side, and help you build a budget you are comfortable with.` }
+    ],
+    sources: [
+      { label: `City of College Station: Tax Rates (2026)`, url: `https://www.cstx.gov/living-here/tax-rates/` },
+      { label: `Community Impact: Brazos County adopts 2026-27 budget and tax rate`, url: `https://communityimpact.com/bryan-college-station/government/brazos-county-adopts-4823m-budget-tax-ratefor-2026-27-fiscal-year/` },
+      { label: `Community Impact: Bryan adopts proposed budget and property tax rate`, url: `https://communityimpact.com/bryan-college-station/government/bryan-adopts-proposed-569m-city-budget-property-tax-rate/` },
+      { label: `Texas REALTORS Q3 2026 market stats (College Station-Bryan)`, url: `https://irp.cdn-website.com/47bce595/files/uploaded/TR+Q3+Stats.pdf` },
+      { label: `KBTX: Here's what has changed in the Bryan-College Station housing market`, url: `https://www.kbtx.com/2026/07/31/heres-what-has-changed-bryan-college-station-housing-market/` }
+    ]
+  },
+  {
     slug: 'tsmc-chip-plant-brazos-county-2026-december-10-hearing-bryan-college-station-housing',
     title: `TSMC's Proposed $22.6 Billion Chip Plant in Brazos County: The December 10 Hearing and What It Could Mean for Bryan-College Station Housing`,
     category: 'Market Update',
