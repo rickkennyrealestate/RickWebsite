@@ -1,5 +1,63 @@
 export const blogPosts = [
   {
+    slug: 'new-years-eve-2026-college-station-bryan-events-fireworks-rules',
+    title: `New Year's Eve 2026 in College Station: Events & Fireworks Rules`,
+    category: 'Local Guide',
+    date: 'December 2026',
+    readTime: '5 min read',
+    excerpt: `How to ring in 2027 in College Station and Bryan: the free Noon Year's Eve at Century Square on Dec. 31, where evening parties usually happen, the local fireworks rules, and a few New Year to-dos for homeowners.`,
+    metaDescription: `New Year's Eve 2026 in College Station: free Noon Year's Eve Dec. 31, 11 a.m.-1 p.m. at Century Square, fireworks rules in Bryan-CS, and homeowner to-dos.`,
+    image: '/assets/images/blog-covers/new-years-eve-2026-college-station-bryan-events-fireworks-rules.jpg',
+    content: [
+      { type: 'p', text: `New Year's Eve 2026 in College Station falls on Thursday, December 31, and the one celebration already on the calendar is the free Noon Year's Eve at Century Square, 175 Century Square Drive, from 11 a.m. to 1 p.m. After that, most of the evening action in Bryan-College Station happens at restaurants, hotels, and bars along Harvey Road, University Drive, and Main Street in Downtown Bryan.` },
+      { type: 'p', text: `This guide covers what is confirmed so far for this year, which local spots have hosted New Year's Eve parties in recent years, what the fireworks rules are inside and outside the city limits, and a short list of New Year to-dos for anyone who owns, or just bought, a home in the Brazos Valley.` },
+      { type: 'h2', text: `Noon Year's Eve at Century Square (Dec. 31, 2026)` },
+      { type: 'p', text: `Century Square's Noon Year's Eve is a daytime countdown for anyone who would rather celebrate before lunch than stay up until midnight. Community Impact lists this year's event for December 31 from 11 a.m. to 1 p.m., free, with a DJ, face painting, and balloon artists. It has become a local tradition: KBTX reported it as Century Square's fifth annual celebration back in 2024, with a countdown to noon and shopping and dining around the plaza.` },
+      { type: 'ul', items: [
+        `Where: Century Square, 175 Century Square Drive, College Station, near the Texas A&M campus`,
+        `When: Thursday, December 31, 2026, 11 a.m. to 1 p.m.`,
+        `Cost: free to attend; food and shopping at the surrounding restaurants and shops are extra`,
+        `Tip: Texas A&M is on winter break, so traffic near campus is usually lighter than during the semester, but plan to arrive early for parking near the plaza`
+      ] },
+      { type: 'h2', text: `Evening New Year's Eve Parties in Bryan-College Station` },
+      { type: 'p', text: `As of early December, most venues had not yet posted their 2026 plans, so check before you book. In recent years, these spots have hosted New Year's Eve events, and many repeat them:` },
+      { type: 'ul', items: [
+        `Hush and Whisper Distilling Co., 219 N. Main St., Bryan: hosted its third annual New Year's Eve party in 2025, with doors at 7 p.m. and a champagne toast before midnight`,
+        `Downtown Bryan's Main Street: hotels, bars, and restaurants such as the LaSalle Hotel and nearby lounges have held ticketed and free parties within walking distance of each other`,
+        `The Tap, 815 Harvey Road, College Station: hosted a Roger Creager New Year's Eve piano bar show in 2025`,
+        `Reveille Rooftop Bar, College Station: held a New Year's Eve DJ night with a midnight champagne toast in 2025`
+      ] },
+      { type: 'p', text: `For this year's lineups, Destination Bryan and Visit College Station both publish New Year's roundups closer to the date. If you are going out, plan a designated driver or a rideshare home before the night starts.` },
+      { type: 'h2', text: `Fireworks Rules in College Station and Bryan` },
+      { type: 'p', text: `This is the question that comes up every year. Fireworks are illegal to use within the city limits of both College Station and Bryan, and that includes sparklers and poppers. KBTX has reported that violations can bring fines of up to $2,500, and officers can issue warnings or citations.` },
+      { type: 'ul', items: [
+        `Texas sales window: retail fireworks sales for the New Year's season run from December 20 through midnight on January 1, according to the Texas State Fire Marshal's summary of state law`,
+        `Near the city line: in past years, county officials have said fireworks are also prohibited within 5,000 feet of the Bryan and College Station city limits, so being just outside town is not always far enough`,
+        `Burn bans: Brazos County lifted its outdoor burn ban on October 5, 2026, but dry, windy weather can bring new restrictions. Check the county's emergency management page before you light anything in the unincorporated county`,
+        `Pets and neighbors: even with city bans, fireworks are often heard from county areas on New Year's Eve, so bring pets inside and keep gates closed`
+      ] },
+      { type: 'h2', text: `Why Your Address Matters: City Limits vs. the County` },
+      { type: 'p', text: `For buyers, New Year's Eve is a good reminder that a "College Station" or "Bryan" mailing address does not always mean a home is inside the city limits. Homes on acreage or in rural subdivisions outside the city limits, in unincorporated Brazos County, follow county rules for things like fireworks, burning, and some land uses, and they may have different services and tax rates than homes in town. If those rules matter to you, Rick can help you confirm which jurisdiction a home is in before you make an offer.` },
+      { type: 'h2', text: `New Year To-Dos for Brazos Valley Homeowners` },
+      { type: 'ul', items: [
+        `Homestead exemption: if you own and live in your home as your main residence on January 1, you can apply with the Brazos Central Appraisal District using Form 50-114. The Texas Tribune reports the school-district homestead exemption is now $140,000, with an extra $60,000 for owners 65 and older or with a disability, and the usual deadline is April 30`,
+        `Property taxes: 2026 property tax bills are generally due by January 31, 2027, before they become delinquent on February 1, so many owners pay before the end of December or in January`,
+        `Records: keep your closing disclosure and settlement statement handy for tax season if you bought or sold in 2026`
+      ] },
+      { type: 'h2', text: `Ring in 2027 Here` },
+      { type: 'p', text: `Whether you head to Century Square for the noon countdown, catch a band in Downtown Bryan, or watch the ball drop at home, New Year's Eve in College Station is low-key and easy to get around. If 2027 is the year you plan to buy, sell, or move to Bryan-College Station, reach out to Rick to talk through neighborhoods, timing, and what the year ahead could look like for you.` }
+    ],
+    sources: [
+      { label: `Community Impact: 15 December Aggieland holiday events to attend (2026)`, url: `https://communityimpact.com/bryan-college-station/events/light-orchestra-parades-parties-15-holiday-events-in-aggieland/` },
+      { label: `KBTX: Noon Year's Eve celebrations at Century Square`, url: `https://www.kbtx.com/2025/01/01/noon-years-eve-celebrations-century-square/` },
+      { label: `KBTX: Hush and Whisper hosts third annual New Year's Eve party in downtown Bryan`, url: `https://www.kbtx.com/2025/12/29/hush-whisper-hosts-third-annual-new-years-eve-party-downtown-bryan/` },
+      { label: `KBTX: Brazos County officials stress firework safety, remind residents of local laws`, url: `https://www.kbtx.com/2025/07/03/brazos-county-officials-stress-firework-safety-remind-residents-local-laws/` },
+      { label: `Texas State Fire Marshal: Fireworks rules (condensed)`, url: `https://tdi.texas.gov/fire/documents/fmfirewrkstatc.pdf` },
+      { label: `KBTX: Brazos County lifts outdoor burn ban (Oct. 2026)`, url: `https://www.kbtx.com/2026/10/06/brazos-county-lifts-outdoor-burn-ban-effective-immediately/` },
+      { label: `Texas Tribune: How to apply for the Texas homestead exemption (Oct. 2026)`, url: `https://www.texastribune.org/2026/10/20/texas-homestead-exemption-how-to-apply/` }
+    ]
+  },
+  {
     slug: 'cost-of-living-college-station-bryan-tx-2026-housing-taxes-utilities',
     title: `Cost of Living in College Station TX (2026): Homes, Taxes & Bills`,
     category: 'Local Guide',
