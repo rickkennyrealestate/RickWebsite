@@ -1,5 +1,60 @@
 export const blogPosts = [
   {
+    slug: 'bryan-vs-college-station-tx-where-to-live-taxes-home-prices',
+    title: `Bryan vs College Station TX: Taxes, Home Prices & Daily Life`,
+    category: 'Buyer Tips',
+    date: 'December 2026',
+    readTime: '6 min read',
+    excerpt: `Bryan or College Station? A side-by-side look at 2026 property tax rates, median home prices, utilities, commutes, and the day-to-day feel of each city, so you can decide where to start your home search.`,
+    metaDescription: `Bryan vs College Station TX: 2026 tax rates ($2.02 vs $1.94 per $100), median home prices, utilities and commutes compared side by side for buyers.`,
+    image: '/assets/images/blog-covers/bryan-vs-college-station-tx-where-to-live-taxes-home-prices.jpg',
+    content: [
+      { type: 'p', text: `Bryan vs College Station is one of the first questions people ask when they start looking at homes in the Brazos Valley. The two cities share a border, a county, and a lot of daily life, but they differ in ways that show up on a tax bill, a utility bill, and a commute. The short answer: College Station homes have tended to cost more, while Bryan carries a slightly higher combined tax rate on a lower typical price.` },
+      { type: 'p', text: `Below, the two cities are compared on the numbers that matter most to buyers, using 2026 tax rates from the Brazos Central Appraisal District and recent Texas REALTORS market data. Always check the details for the specific address you are considering.` },
+      { type: 'h2', text: `Bryan vs College Station at a Glance` },
+      { type: 'p', text: `College Station is the larger city, with about 120,500 residents at the 2020 Census, compared with about 84,000 in Bryan. College Station is home to Texas A&M's main campus, Kyle Field, Northgate, and Century Square. Bryan is the Brazos County seat, with a historic downtown along Main Street, the Texas A&M RELLIS Campus on State Highway 47, and many established neighborhoods with older homes and larger lots.` },
+      { type: 'p', text: `Because the cities sit side by side, many people live in one and work, shop, or go to class in the other. Texas Avenue, Highway 6, Wellborn Road, and FM 2818 (Harvey Mitchell Parkway) connect them, and most cross-town drives take well under half an hour, depending on traffic and Texas A&M's class schedule.` },
+      { type: 'h2', text: `Home Prices: College Station vs Bryan` },
+      { type: 'p', text: `In the Texas REALTORS third-quarter market report linked below, the median home price in the City of College Station was about $349,900, compared with about $267,200 in the City of Bryan. The same report put the College Station-Bryan metro median at about $319,500 and Brazos County at about $325,000.` },
+      { type: 'ul', items: [
+        `College Station: median about $349,900, about 4.0 months of inventory, and about 56 days on market in that report.`,
+        `Bryan: median about $267,200, about 3.9 months of inventory, and about 66 days on market.`,
+        `What drives the gap: College Station has more newer subdivisions on the south side, near Wellborn Road and William D. Fitch Parkway, while Bryan has a larger share of older homes alongside newer areas such as Traditions and the Highway 47 corridor.`
+      ] },
+      { type: 'p', text: `Medians are a starting point, not a forecast. Prices vary widely by neighborhood, age, and lot size in both cities, and past trends do not guarantee future values.` },
+      { type: 'h2', text: `Property Tax Rates in Bryan and College Station (2026)` },
+      { type: 'p', text: `Property taxes are where the two cities differ most per dollar of value. According to the Brazos Central Appraisal District's 2026 adopted rates, per $100 of taxable value:` },
+      { type: 'ul', items: [
+        `City of Bryan: $0.624000, unchanged since 2022.`,
+        `City of College Station: $0.530254.`,
+        `Bryan ISD: $0.948800.`,
+        `College Station ISD: $0.970200.`,
+        `Brazos County (both cities): $0.443474.`,
+        `Typical combined total: about $2.02 per $100 for a home in Bryan and Bryan ISD, and about $1.94 per $100 for a home in College Station and College Station ISD, before exemptions.`
+      ] },
+      { type: 'p', text: `Here is what that looks like on a $300,000 homestead with the $140,000 school homestead exemption applied (and no other exemptions): roughly $4,720 a year in Bryan and Bryan ISD versus roughly $4,470 in College Station and College Station ISD. At each city's median price, though, the typical Bryan bill is lower, about $4,060 versus about $5,440, because the home costs less. These are rough estimates; your bill depends on the exact value, exemptions, and any MUD or PID.` },
+      { type: 'p', text: `School district lines do not always follow city limits, so a Bryan address is not automatically in Bryan ISD, and the reverse is also true. Look up the property on the appraisal district's website to see exactly which entities tax it.` },
+      { type: 'h2', text: `Utilities, Services, and Daily Life` },
+      { type: 'ul', items: [
+        `Utilities: most homes inside College Station get electric, water, sewer, and garbage service on one bill from College Station Utilities. Most homes in Bryan get electricity from Bryan Texas Utilities, the city-owned utility. Homes outside both cities may have a different provider or a private well and septic system.`,
+        `Downtown and dining: Downtown Bryan is known for locally owned restaurants and shops and its monthly First Friday. College Station's dining is spread across Northgate, Century Square, Harvey Road, and Tower Point.`,
+        `Game days: homes near campus in College Station feel the full effect of Aggie football weekends. Much of Bryan is a few miles removed from that traffic.`,
+        `Healthcare: both cities have major hospitals, including CHI St. Joseph Health Regional Hospital in Bryan and Baylor Scott & White Medical Center in College Station.`
+      ] },
+      { type: 'h2', text: `How to Choose Between Bryan and College Station` },
+      { type: 'p', text: `Most buyers decide on a few practical factors rather than the city name. Drive your commute at the time of day you would actually make it. Compare the full monthly cost of two or three real homes, including taxes for that exact address, insurance, and any HOA, MUD, or PID costs. Then think about the home itself: south College Station tends to offer more newer builds, while Bryan often has more older homes, larger lots, and lower price points. For a broader look at budgets, see Rick's cost of living guide for College Station and Bryan.` },
+      { type: 'p', text: `There is no single right answer to Bryan vs College Station, only the right fit for your budget and routine. If you are weighing homes in both cities, reach out to Rick. He can pull the tax details for specific addresses, compare neighborhoods side by side, and help you narrow your search to the homes that make the most sense for you.` },
+    ],
+    sources: [
+      { label: `Brazos Central Appraisal District: 2026 Adopted Tax Rates`, url: `https://brazoscad.org/tax-information/adopted-tax-rates/` },
+      { label: `City of College Station: Tax Rates`, url: `https://www.cstx.gov/living-here/tax-rates/` },
+      { label: `Community Impact: Bryan keeps $0.624 property tax rate in 2026 budget`, url: `https://communityimpact.com/bryan-college-station/government/bryan-adopts-proposed-569m-city-budget-property-tax-rate/` },
+      { label: `Texas REALTORS third-quarter market stats (College Station-Bryan)`, url: `https://irp.cdn-website.com/47bce595/files/uploaded/TR+Q3+Stats.pdf` },
+      { label: `City of College Station: New Residents`, url: `https://www.cstx.gov/living-here/new-residents/` },
+      { label: `Bryan Texas Utilities: Start, Stop, or Transfer Service`, url: `https://btutilities.com/residential` }
+    ],
+  },
+  {
     slug: 'new-years-eve-2026-college-station-bryan-events-fireworks-rules',
     title: `New Year's Eve 2026 in College Station: Events & Fireworks Rules`,
     category: 'Local Guide',
