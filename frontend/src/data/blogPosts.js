@@ -1,5 +1,62 @@
 export const blogPosts = [
   {
+    slug: 'lake-bryan-park-guide-fees-hours-camping-trails-bryan-tx',
+    title: `Lake Bryan Park Guide: Fees, Hours, Camping & Trails`,
+    category: 'Local Guide',
+    date: 'December 2026',
+    readTime: '5 min read',
+    excerpt: `Lake Bryan is Brazos County's go-to spot for boating, fishing, camping, and mountain biking. Here are the current fees, winter and summer hours, campsite prices, park rules, and what living near the lake on Bryan's west side looks like.`,
+    metaDescription: `Lake Bryan park guide: $5 daily fee (kids 10 and under free), open 9 a.m.-8 p.m. Dec-Feb, RV sites from $20/night, trails, fishing and boat ramp info.`,
+    image: '/assets/images/blog-covers/lake-bryan-park-guide-fees-hours-camping-trails-bryan-tx.jpg',
+    content: [
+      { type: 'p', text: `Lake Bryan is the closest place in Brazos County to get out on the water, and it is open 365 days a year at 8200 Sandy Point Road in Bryan. Entry is $5 per person (children 10 and under are free), and winter hours from December through February run 9 a.m. to 8 p.m., stretching to 9 a.m. to 10 p.m. from March through November.` },
+      { type: 'p', text: `Whether you have lived in Bryan-College Station for years or you are new to Aggieland, this Lake Bryan guide covers what it costs, where to camp, what to bring, and the house rules worth knowing before you go. Details come from the park's official site, so it is still smart to check lakebryan.com or call the entrance booth before a big trip.` },
+      { type: 'h2', text: `Where Lake Bryan Is and Who Runs It` },
+      { type: 'p', text: `Lake Bryan sits on the west side of Bryan along Sandy Point Road (FM 1687). Texas Parks and Wildlife's directions are simple: from FM 2818, take FM 1687 west about four miles. From most of College Station that is roughly a 20- to 25-minute drive, depending on where you start and the traffic on Highway 6 or FM 2818.` },
+      { type: 'p', text: `The lake and park are owned and operated by Bryan Texas Utilities (BTU). The lake was impounded in 1974 to serve as the cooling reservoir for a natural gas steam unit at the Roland C. Dansby Power Plant, which began operating in 1978. That history explains a few of the park rules, such as restricted fishing areas near the plant's intake and discharge.` },
+      { type: 'h2', text: `Lake Bryan Fees and Hours` },
+      { type: 'ul', items: [
+        `Daily entry: $5 per person; children 10 and under get in free.`,
+        `Annual pass: $75, a good deal if you plan to visit more than a handful of times a year.`,
+        `Winter hours (December to February): 9 a.m. to 8 p.m.`,
+        `Spring to fall hours (March to November): 9 a.m. to 10 p.m.`,
+        `Day-pass visitors must leave before closing, and boats and other watercraft must be off the lake 30 minutes before the park closes.`,
+        `Entrance booth and reservations: 979-775-7800. After-hours emergencies: 979-821-5772.`
+      ] },
+      { type: 'h2', text: `Camping at Lake Bryan: RV and Tent Sites` },
+      { type: 'p', text: `Lake Bryan has a small campground, so reservations matter, especially on Aggie football home weekends and holidays when RV rates go up. Bookings are made online through the City of Bryan's WebTrac reservation system (linked from lakebryan.com) or by calling the entrance booth.` },
+      { type: 'ul', items: [
+        `RV sites with water and electric: 7 sites, reservation only, $35 a night ($50 on Aggie football home weekends and holidays). Maximum RV length is 30 feet.`,
+        `RV sites with electric only: 6 sites, reservation only, $20 a night ($35 on Aggie football home weekends and holidays).`,
+        `Primitive tent sites: 24 unserviced sites with an overnight pass of $5 per person for ages 11 and up, bought at the entry booth at check-in. Up to two tents and eight campers per site.`,
+        `Weekend RV stays have a two-night minimum, check-in is 2 p.m., check-out is noon, and there is an on-site dump station.`,
+        `Cancel at least 48 hours ahead to avoid losing your payment; a cancellation fee applies.`
+      ] },
+      { type: 'p', text: `Quiet hours in the campground run from 10 p.m. to 6 a.m., though the park notes that live music at Cadillac Ranch, the bar and grill on the shore, can run until 1 a.m. Thursday through Sunday. If you want a quiet night under the stars, a weeknight trip is usually the better bet.` },
+      { type: 'h2', text: `Things to Do: Boating, Fishing, Swimming, and Trails` },
+      { type: 'ul', items: [
+        `Boating: the park calls its ramp the only public boat ramp in Brazos County, and TPWD describes it as a two-lane ramp that fits most boat types.`,
+        `Fishing: the lake is known for largemouth bass, crappie, and catfish. A park fishing permit is required, along with your Texas fishing license, and fishing is not allowed in marked restricted areas or swimming areas.`,
+        `Swimming: allowed except in marked restricted areas, at your own risk. There are no lifeguards on duty at any time.`,
+        `Mountain biking and running: Destination Bryan counts more than 20 miles of hiking, biking, and running trails, which have made Lake Bryan a favorite with local mountain bikers.`,
+        `Food and music: Cadillac Ranch Bar and Grill, a veteran-owned restaurant and bar on the shore, hosts live music and DJs.`
+      ] },
+      { type: 'p', text: `A few rules are worth knowing before you pack the truck: no glass containers, no fireworks, no generators in campsites, no drones, and no ATVs or golf carts. Pets are welcome but must stay on a leash, and campfires belong only in the established fire rings or grills.` },
+      { type: 'h2', text: `Living Near Lake Bryan in West Bryan` },
+      { type: 'p', text: `For many buyers, a lake 20 minutes away is part of the appeal of the Brazos Valley. The area around Sandy Point Road and FM 2818 on Bryan's west side mixes established neighborhoods with larger rural lots and acreage outside city limits, which can mean more room and fewer neighbors, but also things to check closely, like septic systems, water wells, and which taxing districts serve the property.` },
+      { type: 'p', text: `Homes closer to Lake Bryan can also trade a shorter drive to the water for a longer commute to Texas A&M's main campus or South College Station. If you are weighing that tradeoff, it helps to drive the route at rush hour before you make an offer, and to compare the tax rates and utility providers for each address you are considering.` },
+      { type: 'p', text: `Thinking about a home with room for the boat trailer, or just curious what is for sale on Bryan's west side? Reach out to Rick for a no-pressure conversation about neighborhoods, acreage, and commutes across Bryan-College Station.` }
+    ],
+    sources: [
+      { label: `Lake Bryan (official site, Bryan Texas Utilities)`, url: `https://lakebryan.com/` },
+      { label: `Lake Bryan: Camping`, url: `https://lakebryan.com/camping` },
+      { label: `Lake Bryan: Park Rules`, url: `https://lakebryan.com/park-rules` },
+      { label: `Lake Bryan: History`, url: `https://lakebryan.com/history` },
+      { label: `Texas Parks and Wildlife: Lake Bryan Access`, url: `https://tpwd.texas.gov/fishboat/fish/recreational/lakes/bryan/access.phtml` },
+      { label: `Destination Bryan: Lake Bryan`, url: `https://www.destinationbryan.com/things-to-do/outdoors/lake-bryan/` }
+    ]
+  },
+  {
     slug: 'bryan-vs-college-station-tx-where-to-live-taxes-home-prices',
     title: `Bryan vs College Station TX: Taxes, Home Prices & Daily Life`,
     category: 'Buyer Tips',
