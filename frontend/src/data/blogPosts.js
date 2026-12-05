@@ -1,5 +1,52 @@
 export const blogPosts = [
   {
+    slug: 'first-day-hikes-2027-near-college-station-lake-somerville-state-parks',
+    title: `First Day Hikes 2027 Near College Station: Times, Fees & Trails`,
+    category: 'Local Guide',
+    date: 'December 2026',
+    readTime: '5 min read',
+    excerpt: `First Day Hikes 2027 near College Station start Jan. 1 with a 7 a.m. sunrise hike at Lake Somerville. Here are the times, park fees, and nearby trail options.`,
+    metaDescription: `First Day Hikes 2027 near College Station: Jan. 1 sunrise hike at Lake Somerville at 7 a.m., self-guided trails 8:30-4:30, $5 entry. Times, fees & tips.`,
+    image: '/assets/images/blog-covers/first-day-hikes-2027-near-college-station-lake-somerville-state-parks.jpg',
+    content: [
+      { type: 'p', text: `First Day Hikes 2027 near College Station start at sunrise on Friday, January 1, 2027, when Texas State Parks open the new year with guided and self-guided hikes. The closest options for Bryan-College Station residents are at Lake Somerville State Park, where a ranger-led sunrise hike leaves the Birch Creek Unit at 7:00 a.m. and self-guided hikes run from 8:30 a.m. to 4:30 p.m. at both the Birch Creek and Nails Creek units.` },
+      { type: 'p', text: `First Day Hikes are a yearly New Year's Day tradition at state parks across the country, and the Texas Parks and Wildlife Department calendar lists more than 100 First Day events at parks around the state for 2027. If you live in Aggieland, or you are new to the area and still learning what is within an easy drive, here is what is planned nearby, what it costs, and how to make the morning go smoothly.` },
+      { type: 'h2', text: `Lake Somerville State Park: The Closest First Day Hikes 2027 Option` },
+      { type: 'p', text: `Lake Somerville State Park has two units on opposite sides of the lake, Birch Creek on the north shore and Nails Creek on the south shore, connected by the park's long Trailway. Both are roughly an hour's drive west of Bryan-College Station, which makes Lake Somerville the easiest New Year's Day hike for most local households. According to the Texas Parks and Wildlife event listings, this is what is planned for January 1, 2027:` },
+      { type: 'ul', items: [
+        `Birch Creek Unit, First Day Sunrise Hike: 7:00 to 8:30 a.m. A ranger leads an easy-to-moderate walk of about one mile on the Bluestem Bend Trail. Meet at the Eagle Point Trailhead in the Yaupon Camping Area.`,
+        `Birch Creek Unit, self-guided First Day Hike: 8:30 a.m. to 4:30 p.m. Hike any trail, any distance, including the Trailway, then stop by park headquarters to record your miles and pick up a First Day Hike sticker.`,
+        `Nails Creek Unit, self-guided First Day Hike: 8:30 a.m. to 4:30 p.m., with the same any-trail, any-distance format and the mileage check-in at headquarters.`,
+        `Cost: the hikes are free with park entry, which is listed at $5 per person, with kids 12 and under free. A Texas State Parks Pass covers entry. Day passes can be bought at the self-pay kiosk or reserved ahead online.`
+      ] },
+      { type: 'p', text: `Park staff note that programs can be moved, postponed, or canceled, so it is worth checking the event page or calling the park the week before, especially if rain is in the forecast.` },
+      { type: 'h2', text: `More New Year's Day Hikes Within a Drive of Bryan-College Station` },
+      { type: 'p', text: `If you want a different landscape, or you are already heading toward Houston or North Texas for the holidays, several other state parks have First Day Hikes on the 2027 calendar:` },
+      { type: 'ul', items: [
+        `Fort Boggy State Park (near Centerville, north of Bryan): a self-guided hike on the trail or trails of your choice, including the Campbell, Leon Prairie, Tunnel, and Lake trails. Entry is listed at $3 per person ages 13 and up. Report your miles at headquarters or by QR code.`,
+        `Stephen F. Austin State Park (San Felipe, west of Houston): ranger-led hikes at 8:30 a.m., 10:00 a.m., 1:30 p.m., and 3:00 p.m., plus a self-guided option starting at 10:00 a.m. The 8:30 a.m. walk meets at the amphitheater. Entry is listed at $5 per adult, kids 12 and under free.`,
+        `Brazos Bend State Park (southwest of Houston): a First Day Hike on the 1.7-mile Elm Lake Loop from 8:00 a.m. to noon. Day passes are listed at $7 per person ages 13 and up, and the park strongly encourages reserving day passes ahead of time to guarantee entry.`
+      ] },
+      { type: 'h2', text: `Tips for a Smooth First Day Hike` },
+      { type: 'p', text: `New Year's morning in the Brazos Valley can start cold and damp, then warm up quickly by afternoon. A few simple habits make the day easier:` },
+      { type: 'ul', items: [
+        `Reserve a day pass online before you go, especially for popular parks. It saves time at the gate on a busy holiday morning.`,
+        `Bring water, wear sturdy closed-toe shoes, and dress in layers you can peel off as it warms up.`,
+        `Stickers are handed out while supplies last, so earlier arrivals have the best chance of taking one home.`,
+        `If you would rather stay in town, College Station's Lick Creek Park off Rock Prairie Road has nature trails open to the public and makes a quick New Year's Day walk without the drive.`
+      ] },
+      { type: 'h2', text: `Why Outdoor Access Matters When Choosing Where to Live in Aggieland` },
+      { type: 'p', text: `For many buyers moving to Bryan-College Station, being close to trails and water is part of the appeal. South College Station and the Wellborn area put residents near Lick Creek Park, while homes on the west side of Bryan and along State Highway 21 shorten the drive toward Lake Somerville and the rest of Burleson and Washington counties. Buyers who want room for kayaks, a boat, or a camper often look at acreage outside the city limits, where HOA rules and deed restrictions on parking recreational vehicles can be very different from those in a typical subdivision.` },
+      { type: 'p', text: `If you are thinking about a move in 2027 and want to talk through how commute, outdoor access, and property rules line up in different parts of the Brazos Valley, reach out to Rick. He can help you compare areas and find a home that fits the way you like to spend your weekends, New Year's Day included.` },
+    ],
+    sources: [
+      { label: `Texas Parks and Wildlife: First Day Hikes`, url: `https://tpwd.texas.gov/state-parks/park-information/links/first-day-hikes` },
+      { label: `TPWD calendar: First Day Hikes, January 1, 2027`, url: `https://tpwd.texas.gov/calendar/first-day-hikes` },
+      { label: `TPWD: First Day Sunrise Hike, Lake Somerville Birch Creek`, url: `https://tpwd.texas.gov/calendar/lake-somerville-birch-creek/first-day-sunrise-hike` },
+      { label: `TPWD: Self-Guided First Day Hike, Lake Somerville Nails Creek`, url: `https://tpwd.texas.gov/calendar/lake-somerville-state-park-nails-creek-unit/self-guided-first-day-hike` }
+    ],
+  },
+  {
     slug: 'lake-bryan-park-guide-fees-hours-camping-trails-bryan-tx',
     title: `Lake Bryan Park Guide: Fees, Hours, Camping & Trails`,
     category: 'Local Guide',
