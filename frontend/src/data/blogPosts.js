@@ -1,5 +1,61 @@
 export const blogPosts = [
   {
+    slug: 'george-bush-library-college-station-hours-tickets-parking-guide',
+    title: `George Bush Library in College Station: Hours, Tickets & Parking`,
+    category: 'Local Guide',
+    date: 'December 2026',
+    readTime: '5 min read',
+    excerpt: `The George Bush Presidential Library and Museum in College Station is open daily except a few holidays, with $12 adult tickets and free parking in Lot 41. Here is how to plan a visit this winter.`,
+    metaDescription: `George Bush Library in College Station: open Mon-Sat 9:30-5, Sun noon-5, $12 adults, free parking in Lot 41. Closed Dec. 24, 25 & Jan. 1. Visit tips.`,
+    image: '/assets/images/blog-covers/george-bush-library-college-station-hours-tickets-parking-guide.jpg',
+    content: [
+      { type: 'p', text: `The George Bush Library in College Station, officially the George Bush Presidential Library and Museum, is open Monday through Saturday from 9:30 a.m. to 5 p.m. and Sunday from noon to 5 p.m. at 1000 George Bush Drive West on the west side of the Texas A&M campus. Adult tickets are $12, parking is free in Lot 41 right in front of the museum, and this winter the museum is closed only on Christmas Eve, Christmas Day, and New Year's Day.` },
+      { type: 'p', text: `It is one of the easiest places in Bryan-College Station to take out-of-town guests, whether they are in for fall commencement on December 11 and 12 or home for winter break. Here is what to know before you go.` },
+      { type: 'h2', text: `George Bush Library Hours, Tickets, and Holiday Closures` },
+      { type: 'p', text: `According to the museum's Hours and Admission page, the building closes promptly at 5 p.m., so plan to arrive with at least a couple of hours to spare. Current ticket prices are:` },
+      { type: 'ul', items: [
+        `Adults: $12`,
+        `Seniors (62 and up) and retired military with ID: $9`,
+        `College students: $3`,
+        `Youth ages 6 to 17: $5`,
+        `Groups of 20 or more: $8 per person`,
+        `Free: children 5 and under, Texas A&M and Blinn College students with a valid ID, and active-duty military with a valid ID (see the museum's admission page for the full policy)`
+      ] },
+      { type: 'p', text: `Tickets can be bought online or at the museum, and only credit and debit cards are accepted. Admission includes special exhibits and the orientation film. The museum also offers $2 off regular admission with a current-season Texas A&M Athletics home event ticket. This season the museum is closed Thursday, December 24, Friday, December 25, and Friday, January 1, 2027, which leaves most of winter break open for a visit on a cold or rainy day.` },
+      { type: 'h2', text: `What to See Inside This Winter` },
+      { type: 'p', text: `The permanent galleries trace George H.W. Bush's life, from his World War II service as a Navy pilot to the presidency. Through May 16, 2027, the Ansary Gallery of American History also hosts E Pluribus Unum: Celebrating the American Experience, a temporary exhibit tied to the nation's 250th anniversary. KBTX reported that it is arranged by theme, with sections on American symbols, food, film, music, and craft.` },
+      { type: 'p', text: `Planning ahead? The museum's upcoming-exhibits page lists Cold War: Soviets, Spies, and Secrets, a rotating exhibit scheduled for July 4, 2027 through July 9, 2028.` },
+      { type: 'h2', text: `The Grounds, the Gravesite, and the 4141 Locomotive` },
+      { type: 'p', text: `Some of the best parts of a visit are outside, on the library's roughly 90 acres of Texas A&M's west campus:` },
+      { type: 'ul', items: [
+        `The Bush family gravesite, where President George H.W. Bush, First Lady Barbara Bush, and their daughter Robin are buried. It sits behind the Presidential Pond, just under half a mile from the museum's front doors, and is reached by sidewalk only (with stairs and a ramp for wheelchairs and strollers) during regular museum hours.`,
+        `The Barbara Bush Rose Garden and gazebo, dedicated in 2006, beside the Presidential Pond, where catch-and-release fishing with barbless hooks is still allowed.`,
+        `The Day the Wall Came Down, a bronze monument by Veryl Goodnight dedicated in 1997, showing horses leaping over a section of the Berlin Wall.`,
+        `A bronze statue of President Bush by Chas Fagan, dedicated in 2014.`,
+        `Union Pacific No. 4141, the locomotive painted to match Air Force One that led the 2018 funeral train to College Station, now displayed in a pavilion on the grounds.`
+      ] },
+      { type: 'h2', text: `Parking, Food, and Tips for Locals` },
+      { type: 'p', text: `Parking is free for museum visitors in Lot 41, and RV and bus parking is available. On Aggie game days or during big campus events, check Texas A&M Transportation Services at transport.tamu.edu for closures before you head over. From Bryan, plan on roughly 15 to 20 minutes depending on traffic.` },
+      { type: 'ul', items: [
+        `Food: Daisy's Table, in the James A. Baker III Pavilion, is open during museum hours, takes no reservations, and does not require a museum ticket.`,
+        `Bags: luggage and large bags are not allowed, and purses must be smaller than 17 by 24 inches.`,
+        `Photos are welcome, but no flash.`,
+        `Pets are not allowed inside; ADA service animals are.`,
+        `The museum is ADA accessible, with a limited number of free wheelchairs, and its videos are closed-captioned.`
+      ] },
+      { type: 'h2', text: `Why the Bush Library Is Part of Everyday Life in Aggieland` },
+      { type: 'p', text: `For people who live here, the Bush Library is less a once-a-year field trip and more a local amenity: a quiet walk around the pond, an easy outing for visiting relatives, and a year-round museum a few minutes from many College Station neighborhoods. When Rick helps buyers compare parts of Bryan-College Station, proximity to campus landmarks, and the game-day traffic that comes with them, is one of the practical factors worth weighing.` },
+      { type: 'p', text: `If you are thinking about buying or selling in Bryan-College Station in 2027 and want local insight on which areas fit your commute, budget, and day-to-day routine, reach out to Rick. He is happy to talk through the options, whether you are already here or still planning your move to Aggieland.` },
+    ],
+    sources: [
+      { label: `George Bush Presidential Library and Museum: Hours and Admission`, url: `https://www.bush41library.gov/visit/hours-admission` },
+      { label: `George Bush Presidential Library and Museum: Directions and Parking`, url: `https://www.bush41library.gov/visit/directions` },
+      { label: `George Bush Presidential Library and Museum: The Grounds`, url: `https://www.bush41library.gov/visit/grounds` },
+      { label: `George Bush Presidential Library and Museum: The Bush Family Gravesite`, url: `https://www.bush41library.gov/visit/bush-family-gravesite` },
+      { label: `KBTX: Bush Library exhibit explores American culture on the nation's 250th anniversary`, url: `https://www.kbtx.com/2026/07/16/bush-library-exhibit-explores-american-culture-nations-250th-anniversary/` }
+    ],
+  },
+  {
     slug: 'first-day-hikes-2027-near-college-station-lake-somerville-state-parks',
     title: `First Day Hikes 2027 Near College Station: Times, Fees & Trails`,
     category: 'Local Guide',
