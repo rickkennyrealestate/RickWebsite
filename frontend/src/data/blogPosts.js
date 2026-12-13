@@ -1,5 +1,43 @@
 export const blogPosts = [
   {
+    slug: 'messina-hof-winery-bryan-tx-hours-tastings-tours-guide',
+    title: `Messina Hof Winery in Bryan: Hours, Tastings & Tours Guide`,
+    category: 'Local Guide',
+    date: 'December 2026',
+    readTime: '6 min read',
+    excerpt: `A local guide to Messina Hof's Estate Winery in Bryan: current hours, tasting prices, cellar tours, December holiday events, and what the Old Reliance Road area is like for buyers.`,
+    metaDescription: `Messina Hof Winery in Bryan, TX: hours, $28-$40 tastings, cellar tours, the Dec. 19 Holiday Cellar Tour, New Year's Eve event, and directions.`,
+    image: '/assets/images/blog-covers/messina-hof-winery-bryan-tx-hours-tastings-tours-guide.jpg',
+    content: [
+      { type: 'p', text: `Messina Hof Winery's Estate in Bryan sits at 4545 Old Reliance Road, about two miles east of Highway 6, and its tasting room is open seven days a week. Founded in 1977 with a single experimental acre of grapevines, Messina Hof has grown into one of the best-known destinations in the Brazos Valley. Whether you are new to Bryan-College Station, hosting visitors over winter break, or just want a plan for a weekend afternoon, this guide covers the hours, tastings, tours, holiday events, and what the surrounding part of Bryan is like if you are thinking about living nearby.` },
+      { type: 'h2', text: `Messina Hof Hours, Address, and Directions` },
+      { type: 'p', text: `Messina Hof's Bryan pages currently post these Estate hours: Monday and Tuesday from 3 to 8 p.m., Wednesday through Saturday from 11 a.m. to 9 p.m., and Sunday from 11 a.m. to 6 p.m. The separate tasting room page lists slightly shorter hours (noon to 8 p.m. Wednesday through Saturday and noon to 6 p.m. Sunday), so call (979) 778-9463 or check the website before you go, especially around Christmas and New Year's.` },
+      { type: 'p', text: `To get there, take Highway 6 (Earl Rudder Freeway) to the Old Reliance Road exit and head east for about two miles. Parking is on site. From most of Bryan and College Station it is a straightforward drive up Highway 6, which makes it an easy outing for out-of-town guests staying near Texas A&M.` },
+      { type: 'h2', text: `Messina Hof Wine Tastings and Prices` },
+      { type: 'p', text: `The Estate offers six styles of wine tasting. Each includes five wines and a keepsake glass, and prices posted in December 2026 were:` },
+      { type: 'ul', items: [`White, Red, Mix, or Sweet tasting: $28 each, with five wines in the style you choose (dry, off-dry, semi-sweet, or dessert)`, `Premium tasting: $35 for five premium wines`, `Library tasting: $40 for five aged wines, white or red`] },
+      { type: 'p', text: `Groups of four or fewer can walk in for a tasting without a reservation, while groups of four to 12 can book ahead through Messina Hof's reservation page on Tock. There is also a weekday happy hour from 4 to 6 p.m. with $5 select glasses of wine (listings differ on whether it runs Monday through Thursday or Monday through Friday, so confirm before you plan around it). Prices and hours can change, so treat these as a starting point.` },
+      { type: 'h2', text: `Cellar Tours, Dining, and Staying on the Estate` },
+      { type: 'p', text: `For a behind-the-scenes look, the Tour and Tasting takes guests through the vineyard, the production spaces, and the barrel room with a glass of Texas sparkling wine in hand; it is booked through Tock. The Estate also has The Vintage House restaurant, which takes reservations, and The Villa, a bed and breakfast for an overnight stay without leaving the property.` },
+      { type: 'p', text: `One bit of local history worth knowing: the tasting room building was originally home to the Ursuline Academy and was the first building on the property that is now the Messina Hof Estate. Some of its original architecture is still visible today.` },
+      { type: 'h2', text: `Messina Hof Holiday Events and What's Ahead in 2027` },
+      { type: 'p', text: `Messina Hof's Tock calendar lists several seasonal events over the next few weeks. Space is limited, so book early:` },
+      { type: 'ul', items: [`Holiday Cellar Tour: Saturday, Dec. 19, 2026, 6 to 8:30 p.m., listed at $45. It includes mulled wine, a tour of the decorated winery and production areas, a guided tasting of four wines, and a souvenir glass. There is light outdoor walking, so dress warmly and arrive 15 minutes early.`, `Midnight in Messina (New Year's Eve): Thursday, Dec. 31, 2026, 4 to 6:30 p.m., listed at $90 per ticket including service charge. The early timing makes it easy to pair with other New Year's Eve plans around town.`, `Vine pruning experiences: Sunday, Jan. 10 and Sunday, Jan. 17, 2027 (1 to 2:30 p.m.), plus Friday, Jan. 15 (4:30 to 6:30 p.m.), listed at $30 per ticket.`, `Annual favorites: the spring Wine and Roses Festival (the 42nd annual was held April 25, 2026) and the summer Harvest Festival, a tradition since the winery opened in 1977. The 2027 dates have not been announced yet.`] },
+      { type: 'h2', text: `Living Near Messina Hof in Northeast Bryan` },
+      { type: 'p', text: `The Old Reliance Road corridor east of Highway 6 is a mix of rural acreage, established subdivisions such as Austin's Colony, and newer growth. Several commercial tracts near the Highway 6 and Old Reliance Road intersection have been marketed for development, a sign of how this part of Bryan continues to fill in. For buyers, the area can offer more land than you typically find closer to campus, with Highway 6 as the main route south to Texas A&M, Post Oak Mall, and south College Station.` },
+      { type: 'p', text: `If you are looking at acreage along Old Reliance Road or the surrounding county roads, plan to check whether a property is inside Bryan city limits, whether it uses septic and a private well or city utilities, and whether any part of the land sits in a floodplain. Those details can affect your property taxes, insurance, and inspection plan, so it helps to sort them out early in your search.` },
+      { type: 'p', text: `Messina Hof is one of those places that makes Bryan feel like home, whether you are toasting the holidays or showing visiting family around. If you are thinking about buying or selling in Bryan, College Station, or anywhere in the Brazos Valley, reach out to Rick for local insight on neighborhoods, acreage, and the Highway 6 corridor.` }
+    ],
+    sources: [
+      { label: `Messina Hof: Bryan/College Station Estate Winery`, url: `https://messinahof.com/bryan` },
+      { label: `Messina Hof: Estate Winery Experiences (tastings and tours)`, url: `https://messinahof.com/bryan/estate-winery-experiences/` },
+      { label: `Messina Hof: Tasting Room`, url: `https://www.messinahof.com/bryan/tasting-room/` },
+      { label: `Messina Hof Estate Winery events and reservations (Tock)`, url: `https://www.exploretock.com/messina-hof-est` },
+      { label: `Destination Bryan: Messina Hof Winery and Resort`, url: `https://www.destinationbryan.com/directory/messina-hof-winery-and-resort/` },
+      { label: `KBTX: Messina Hof's annual Harvest Fest returns July 24 (2026)`, url: `https://www.kbtx.com/2026/07/17/messina-hofs-annual-harvest-fest-returns-july-24-with-vineyard-tours-grape-stomping-more/` }
+    ]
+  },
+  {
     slug: 'gardens-at-texas-am-university-college-station-hours-parking-guide',
     title: `The Gardens at Texas A&M: Hours, Parking & What to See`,
     category: 'Local Guide',
